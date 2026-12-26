@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- POOJA LASER INTRO -->
+    <div class="intro-screen" id="introScreen">
+        <svg class="laser-name" viewBox="0 0 800 180">
+            <text x="400" y="130"
+                  text-anchor="middle"
+                  class="laser-text"
+                  pathLength="1000">POOJA</text>
+        </svg>
+    </div>
+
+    <!-- MAIN DASHBOARD -->
+    <div class="main-content" id="mainContent">
+
+        <header class="header">
+            <h1><span class="star>✦</span> 
+                KANBAN BOARD
+                <span class=star">✦</span></h1>
+            <p>Organize your work. Own your progress.</p>
+        </header>
+
+        <!-- ADD TASK -->
+        <section class="task-input">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your next task..."
+            >
+
+            <button id="addBtn">+ Add Task</button>
+
+            <p id="errorMsg"></p>
+
+        </section>
+
+        <!-- KANBAN COLUMNS -->
+        <main class="board">
+
+            <section class="column" id="todo">
+                <div class="column-heading">
+                    <h2>To Do</h2>
+                    <span class="count">0</span>
+                </div>
+                <div class="task-list"></div>
+            </section>
+
+            <section class="column" id="progress">
+                <div class="column-heading">
+                    <h2>In Progress</h2>
+                    <span class="count">0</span>
+                </div>
+                <div class="task-list"></div>
+            </section>
+
+            <section class="column" id="done">
+                <div class="column-heading">
+                    <h2>Completed</h2>
+                    <span class="count">0</span>
+                </div>
+                <div class="task-list"></div>
+            </section>
+
+        </main>
+
+        <footer>
+            <p>✦ Stay focused. Keep building. ✦</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
